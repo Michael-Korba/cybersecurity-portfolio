@@ -2,9 +2,13 @@
 
 ## About Me
 
-I am transitioning into cybersecurity with a professional background in occupational health and safety, compliance, audit review and risk management.
+I have a professional background in occupational health and safety, compliance, audit review and risk management.
 
-I am currently completing the Google Cybersecurity Professional Certificate to develop my technical knowledge and practical cybersecurity skills. My primary interests include governance, risk and compliance (GRC), information security, access management and security operations.
+I am currently expanding my knowledge of cybersecurity through self-paced learning and completing the Google Cybersecurity Professional Certificate.
+
+My areas of interest include governance, risk and compliance (GRC), information security, access management and cybersecurity risk assessment.
+
+This portfolio documents my educational projects, practical learning exercises and personal development in cybersecurity.
 
 ## Education and Certifications
 
