@@ -20,9 +20,9 @@ I am currently completing the Google Cybersecurity Professional Certificate to d
 
 ## Cybersecurity Projects
 
-### Risk Assessment
+### [Botium Toys Security Assessment](https://github.com/Mike-Korba/botium-toys-security-assessment)
 
-Identifying security risks, assessing threats and vulnerabilities, and recommending appropriate security controls to reduce organizational risk.
+Identifying security risks, assessing threats and vulnerabilities, evaluating existing security controls and recommending improvements to reduce organizational risk.
 
 ### File Permissions in Linux
 
