@@ -1,46 +1,57 @@
-Cybersecurity Portfolio
+# Cybersecurity Portfolio
 
-About Me
+## About Me
 
-I am an aspiring cybersecurity professional with a background in occupational health and safety, compliance, audit review and risk management. I am currently completing the Google Cybersecurity Professional Certificate to build my technical skills and transition into the cybersecurity industry.
+I am transitioning into cybersecurity with a professional background in occupational health and safety, compliance, audit review and risk management.
 
-My primary interests include governance, risk and compliance (GRC), information security, access management and security operations.
+I am currently completing the Google Cybersecurity Professional Certificate to develop my technical knowledge and practical cybersecurity skills. My primary interests include governance, risk and compliance (GRC), information security, access management and security operations.
 
-Education and Certifications
+## Education and Certifications
 
-Completed
-Google IT Support Professional Certificate
-CompTIA IT Fundamentals (ITF+)
-Occupational Safety and Health Certificate, University of New Brunswick
+### Completed
 
-In Progress
-Google Cybersecurity Professional Certificate
+- Google IT Support Professional Certificate
+- CompTIA IT Fundamentals (ITF+)
+- Occupational Safety and Health Certificate, University of New Brunswick
 
-Cybersecurity Projects
-Risk Assessment
-Demonstrates my ability to assess security risks, identify potential threats and vulnerabilities, and recommend appropriate security controls.
+### In Progress
 
-File Permissions in Linux
-Demonstrates my ability to review, modify and verify file and directory permissions using Linux commands while applying the principle of least privilege.
+- Google Cybersecurity Professional Certificate
 
-Technical Skills
-Linux command line
-File and directory management
-Access control and authorization
-Risk assessment
-Security controls
-Network security fundamentals
-Security hardening
-Cybersecurity frameworks and principles
-IT troubleshooting
+## Cybersecurity Projects
 
-Areas of Interest
-Governance, Risk and Compliance (GRC)
-Cybersecurity Risk Management
-Security Auditing and Compliance
-Identity and Access Management (IAM)
-Security Operations
-Incident Response
+### Risk Assessment
 
-Portfolio Development
-This repository documents my practical cybersecurity projects, technical exercises and professional development. I will continue adding projects as I complete additional training and certifications.
+Identifying security risks, assessing threats and vulnerabilities, and recommending appropriate security controls to reduce organizational risk.
+
+### File Permissions in Linux
+
+Reviewing, modifying and verifying file and directory permissions using Linux commands to manage authorization and apply the principle of least privilege.
+
+## Technical Skills
+
+- Linux command line
+- File and directory management
+- Access control and authorization
+- Risk assessment and management
+- Security controls
+- Network security fundamentals
+- System hardening
+- Cybersecurity frameworks and principles
+- IT support and troubleshooting
+
+## Areas of Interest
+
+- Governance, Risk and Compliance (GRC)
+- Cybersecurity Risk Management
+- Security Auditing and Compliance
+- Identity and Access Management (IAM)
+- Information Security
+- Security Operations
+- Incident Response
+
+## Portfolio Development
+
+This repository documents my practical cybersecurity projects, technical exercises and ongoing professional development.
+
+I will continue adding projects as I complete additional training, develop my technical skills and pursue industry certifications.
