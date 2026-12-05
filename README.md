@@ -24,7 +24,7 @@ I am currently completing the Google Cybersecurity Professional Certificate to d
 
 Identifying security risks, assessing threats and vulnerabilities, evaluating existing security controls and recommending improvements to reduce organizational risk.
 
-### File Permissions in Linux
+### [File Permissions in Linux](linux-file-permissions/)
 
 Reviewing, modifying and verifying file and directory permissions using Linux commands to manage authorization and apply the principle of least privilege.
 
