@@ -32,7 +32,7 @@ Identifying security risks, assessing threats and vulnerabilities, evaluating ex
 
 Reviewing, modifying and verifying file and directory permissions using Linux commands to manage authorization and apply the principle of least privilege.
 
-### [Apply Filters to SQL Queries](Apply%20Filters%20to%20SQL%20Queries.pdf)
+### [Apply Filters to SQL Queries](Apply%20filters%20to%20SQL%20queries.pdf)
 
 Using SQL queries, logical operators and wildcards to investigate suspicious login activity, filter database records and identify employee computers requiring security updates.
 
